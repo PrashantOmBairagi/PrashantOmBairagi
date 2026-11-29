@@ -6,14 +6,14 @@ Building APIs, shipping projects, solving DSA, and occasionally negotiating with
 </p>
 
 <p align="center">
-  <a href="https://prashant-bairagi-portfolio.vercel.app">
+  <a href="https://prashantbairagi.tech">
     <img src="https://img.shields.io/badge/Portfolio-Live-22c55e?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/prashant-bairagi-kmlpr">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/prashantbairagi2018/">
-    <img src="https://img.shields.io/badge/LeetCode-140%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/LeetCode-250%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=PrashantOmBairagi&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
 </p>
@@ -25,8 +25,8 @@ Building APIs, shipping projects, solving DSA, and occasionally negotiating with
 Backend-focused engineering student at **Jabalpur Engineering College** from **Shujalpur/Kamalpur** passionate about building systems that move beyond localhost.
 Most of my time currently goes into Java, Spring Boot, databases, APIs, deployment, and solving DSA problems.
 
-* 💻 Solved **200+ LeetCode problems**
-* 🚀 Built and deployed multiple backend SpringBoot applications
+* 💻 Solved **250+ LeetCode problems**
+* 🚀 Built and deployed multiple backend SpringBoot applications. Live product @ https://www.kharchapani.live
 * ⚙️ Interested in backend architecture, APIs, and scalable systems
 * 🔧 Experience with embedded systems, RF communication, and PCB design
 * 🌱 Currently sharpening skills to become a stronger backend developer
@@ -65,9 +65,9 @@ Most of my time currently goes into Java, Spring Boot, databases, APIs, deployme
 Backend: Spring Boot
 Database: MySQL
 Current Project: Kharcha Pani - Personal Finance Tracker for Modern India
-DSA Progress: 200+ Problems Solved
+DSA Progress: 250+ Problems Solved
 Learning: Advanced Spring Boot
-Status: Building & Learning
+Status: Live product @ https://www.kharchapani.live
 ```
 
 ---
@@ -87,7 +87,7 @@ Backend-focused finance tracking system designed to explore clean architecture, 
 
 🔗 [Repository](https://github.com/PrashantOmBairagi/smart-finance-tracker) &nbsp;|&nbsp; 
 🌐 [Swagger Documentation](https://smart-finance-tracker-v2-1-0.onrender.com/swagger-ui/index.html) &nbsp;|&nbsp;
-💻 [Download Apk](https://github.com/PrashantOmBairagi/kharcha-pani/releases/latest)
+💻 [Download Apk](https://www.kharchapani.live)
 
 ---
 ### Portfolio Contact API
@@ -102,7 +102,7 @@ Features request validation, exception handling, PostgreSQL persistence, REST AP
 ![Render](https://img.shields.io/badge/Render-555555?style=for-the-badge&logo=render&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon_PostgreSQL-555555?style=for-the-badge&logo=neon&logoColor=white)
 
-🔗 [Backend Repository](https://github.com/PrashantOmBairagi/portfolio-backend-api) &nbsp;|&nbsp; 🌐 [Live Portfolio](https://prashant-bairagi-portfolio.vercel.app)
+🔗 [Backend Repository](https://github.com/PrashantOmBairagi/portfolio-backend-api) &nbsp;|&nbsp; 🌐 [Live Portfolio](https://prashantbairagi.tech)
 
 ---
 
