@@ -1,12 +1,14 @@
 <p align="center">
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a5c2a,100:FFD700&height=220&section=header&text=PRASHANT%20BAIRAGI&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&fontAlign=50&desc=Backend%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20REST%20APIs%20%E2%80%A2%20PostgreSQL&descAlignY=58&descSize=15" />
+  <a href="https://www.prashantbairagi.tech/">
+    <img width="100%" src="./assets/portfolio-hero.png" alt="Prashant Bairagi — Java & Spring Boot backend engineer" />
+  </a>
 </p>
 <p align="center">
 Building APIs, shipping projects, solving DSA, and occasionally negotiating with NullPointerExceptions.
 </p>
 
 <p align="center">
-  <a href="https://prashantbairagi.tech">
+  <a href="https://www.prashantbairagi.tech/">
     <img src="https://img.shields.io/badge/Portfolio-Live-22c55e?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/prashant-bairagi-kmlpr">
@@ -102,7 +104,7 @@ Features request validation, exception handling, PostgreSQL persistence, REST AP
 ![Render](https://img.shields.io/badge/Render-555555?style=for-the-badge&logo=render&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon_PostgreSQL-555555?style=for-the-badge&logo=neon&logoColor=white)
 
-🔗 [Backend Repository](https://github.com/PrashantOmBairagi/portfolio-backend-api) &nbsp;|&nbsp; 🌐 [Live Portfolio](https://prashantbairagi.tech)
+🔗 [Backend Repository](https://github.com/PrashantOmBairagi/portfolio-backend-api) &nbsp;|&nbsp; 🌐 [Live Portfolio](https://www.prashantbairagi.tech/)
 
 ---
 
