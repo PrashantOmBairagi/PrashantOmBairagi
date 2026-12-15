@@ -88,7 +88,7 @@ Backend-focused finance tracking system designed to explore clean architecture, 
 ![MySQL](https://img.shields.io/badge/MySql-555555?style=for-the-badge&logo=postgresql&logoColor=white)
 
 🔗 [Repository](https://github.com/PrashantOmBairagi/smart-finance-tracker) &nbsp;|&nbsp; 
-🌐 [Swagger Documentation](https://smart-finance-tracker-v2-1-0.onrender.com/swagger-ui/index.html) &nbsp;|&nbsp;
+🌐 [Kharcha Pani ](https://www.kharchapani.live) &nbsp;|&nbsp;
 💻 [Download Apk](https://www.kharchapani.live)
 
 ---
