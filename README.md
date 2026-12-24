@@ -15,7 +15,7 @@ Building APIs, shipping projects, solving DSA, and occasionally negotiating with
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/prashantbairagi2018/">
-    <img src="https://img.shields.io/badge/LeetCode-250%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/LeetCode-300%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=PrashantOmBairagi&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
 </p>
@@ -27,7 +27,7 @@ Building APIs, shipping projects, solving DSA, and occasionally negotiating with
 Backend-focused engineering student at **Jabalpur Engineering College** from **Shujalpur/Kamalpur** passionate about building systems that move beyond localhost.
 Most of my time currently goes into Java, Spring Boot, databases, APIs, deployment, and solving DSA problems.
 
-* 💻 Solved **250+ LeetCode problems**
+* 💻 Solved **300+ LeetCode problems**
 * 🚀 Built and deployed multiple backend SpringBoot applications. Live product @ https://www.kharchapani.live
 * ⚙️ Interested in backend architecture, APIs, and scalable systems
 * 🔧 Experience with embedded systems, RF communication, and PCB design
@@ -67,7 +67,7 @@ Most of my time currently goes into Java, Spring Boot, databases, APIs, deployme
 Backend: Spring Boot
 Database: MySQL
 Current Project: Kharcha Pani - Personal Finance Tracker for Modern India
-DSA Progress: 250+ Problems Solved
+DSA Progress: 300+ Problems Solved
 Learning: Advanced Spring Boot
 Status: Live product @ https://www.kharchapani.live
 ```
